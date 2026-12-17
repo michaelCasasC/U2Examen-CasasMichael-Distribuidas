@@ -1,0 +1,25 @@
+.season-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.season-item{padding:16px;background:#111514;border:1px solid var(--line);border-radius:9px;display:grid;gap:8px;min-width:0}
+.season-item b{font:500 16px 'Space Grotesk';overflow-wrap:anywhere}
+.season-item>span:last-child{font-size:12px;color:var(--muted)}
+.season-number{font-size:10px;letter-spacing:1.3px;color:var(--lime)}
+.card{min-width:0;overflow:hidden}
+.card h3{overflow-wrap:anywhere}
+.card-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;max-width:100%}
+.card-actions button{flex:1 1 68px;min-width:0;max-width:100%;white-space:nowrap;padding:8px 9px}
+.inline-details[hidden]{display:none!important}
+.card.expanded{grid-column:1/-1;min-height:0;justify-content:flex-start}
+.card-actions{flex-wrap:wrap;gap:7px;margin-top:14px;max-width:100%}
+.card-actions button{flex:1 1 68px;min-width:0;max-width:100%;white-space:nowrap;padding:8px 9px}
+.inline-details{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);min-width:0}
+.inline-detail-heading{display:grid;gap:8px;margin-bottom:14px}
+.inline-detail-heading span{font-size:13px;color:var(--muted)}
+.inline-detail-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:16px}
+.inline-detail-meta>div{display:grid;gap:7px;min-width:0;padding:12px;background:#111514;border:1px solid var(--line);border-radius:8px}
+.inline-detail-meta small{letter-spacing:1px}
+.inline-detail-meta b{font-weight:600;overflow-wrap:anywhere}
+.inline-seasons{border-top:1px solid var(--line);padding-top:14px}
+.inline-seasons>.season-list{margin-top:10px}
+.season-item{min-width:0}
+.card h3{overflow-wrap:anywhere}
+@media(max-width:650px){.inline-detail-meta{grid-template-columns:1fr 1fr}.card-actions button{flex-basis:70px}}
